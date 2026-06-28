@@ -8,7 +8,7 @@
 
 ## 🧘‍♀️ About Me
 
-I build VRChat worlds in Unity and Blender, stream ASMR on [Twitch](https://www.twitch.tv/SweetSamanthaVR) and spend the rest of my time chasing "what if?" ideas, turning them into small tools, experiments, or experiences just to see what happens.
+I build VRChat worlds in Unity and Blender, stream ASMR on [Twitch](https://www.twitch.tv/SweetSamanthaASMR) and spend the rest of my time chasing "what if?" ideas, turning them into small tools, experiments, or experiences just to see what happens.
 
 This GitHub is my playground. Expect tinkering.
 
@@ -45,9 +45,7 @@ This GitHub is my playground. Expect tinkering.
 <div align="center">
 <p>
   <a href="https://SweetSamanthaVR.com" target="_blank"><img src="https://img.shields.io/badge/My%20Website-F8BBD0?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"/></a>
-  <a href="https://www.twitch.tv/SweetSamanthaVR" target="_blank"><img src="https://img.shields.io/badge/Twitch-F8BBD0?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"/></a>
-  <a href="https://kick.com/SweetSamanthaVR" target="_blank"><img src="https://img.shields.io/badge/Kick-F8BBD0?style=for-the-badge&logo=kick&logoColor=white" alt="Kick"/></a>
-</p>
+  <a href="https://www.twitch.tv/SweetSamanthaASMR" target="_blank"><img src="https://img.shields.io/badge/Twitch-F8BBD0?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"/></a></p>
 </div>
 
 ---
