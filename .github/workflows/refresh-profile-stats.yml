@@ -1,0 +1,33 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'SweetSamanthaVR/SweetSamanthaVR' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh cards
+        run: python3 scripts/update_github_stats.py
+      - name: Save updated cards
+        run: |
+          if git diff --quiet -- assets/github-stats.svg assets/github-stats-mobile.svg; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/github-stats.svg assets/github-stats-mobile.svg
+          git commit -m 'chore: refresh profile stats'
+          git push origin "HEAD:${GITHUB_REF}"
