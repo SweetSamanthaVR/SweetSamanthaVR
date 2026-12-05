@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="208" viewBox="0 0 640 208" role="img" aria-labelledby="title summary">
+  <title id="title">Repository statistics</title>
+  <desc id="summary">9 public repositories, 19 stars on my repositories, and 2 forks of my repositories. Last updated 5 December 2026.</desc>
+  <defs>
+    <linearGradient id="plum" x2="100%" y2="100%">
+      <stop stop-color="#352037"/>
+      <stop offset="1" stop-color="#513048"/>
+    </linearGradient>
+    <linearGradient id="header-rose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#4B2947"/>
+      <stop offset=".54" stop-color="#6C3A59"/>
+      <stop offset="1" stop-color="#5B314D"/>
+    </linearGradient>
+    <clipPath id="card-bounds">
+      <rect x=".5" y=".5" width="639" height="207" rx="18"/>
+    </clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="639" height="207" rx="18" fill="url(#plum)"/>
+  <g clip-path="url(#card-bounds)">
+    <rect width="640" height="48" fill="url(#header-rose)"/>
+    <path d="M575 0H640V48H522C548 37 569 20 575 0Z" fill="#E5A3C2" opacity=".28"/>
+    <path d="M600 0C591 21 573 38 553 48" fill="none" stroke="#FCE4EE" opacity=".24"/>
+    <path d="M0 48h640" stroke="#C089A5" opacity=".38"/>
+  </g>
+  <rect x=".5" y=".5" width="639" height="207" rx="18" fill="none" stroke="#A56C8D"/>
+  <text x="320" y="35" fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
+  <path d="M214 64v80M426 64v80" fill="none" stroke="#C089A5" opacity=".30"/>
+  <g fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" text-anchor="middle">
+    <text id="repos" x="108" y="108">9</text>
+    <text id="stars" x="320" y="108">19</text>
+    <text id="forks" x="532" y="108">2</text>
+  </g>
+  <g fill="#F8BBD0" font-family="Segoe UI, Arial, sans-serif" font-size="17" text-anchor="middle">
+    <text x="108" y="138">Public repositories</text>
+    <text x="320" y="138">Stars on my repositories</text>
+    <text x="532" y="138">Forks of my repositories</text>
+  </g>
+  <path d="M52 159.5h536" fill="none" stroke="#C089A5" opacity=".30"/>
+  <text id="snapshot" x="320" y="186.5" fill="#D5ACC2" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Last updated: 5 December 2026</text>
+</svg>

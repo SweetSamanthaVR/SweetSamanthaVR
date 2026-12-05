@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-labelledby="title">
+  <title id="title">Hey there, I’m SweetSamanthaVR!</title>
+  <defs>
+    <linearGradient id="plum" x2="100%" y2="100%">
+      <stop stop-color="#352037"/>
+      <stop offset="1" stop-color="#663755"/>
+    </linearGradient>
+    <linearGradient id="blush" x2="75%" y2="100%">
+      <stop stop-color="#FCE4EE"/>
+      <stop offset="1" stop-color="#E5A3C2"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1000" height="280" rx="24"/></clipPath>
+    <path id="petal" d="M0 0C-47-10-70-60-48-100C-14-100 23-62 0 0Z"/>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+    <rect width="1000" height="280" fill="url(#plum)"/>
+    <path d="M795 0H1000V280H677C724 250 765 217 760 170C755 118 721 62 795 0Z" fill="url(#blush)"/>
+    <path d="M859-13C789 61 817 99 827 154C838 211 789 248 732 292" fill="none" stroke="#FFF3F8" stroke-width="1.4" opacity=".64"/>
+    <path d="M886-12C826 62 850 101 862 152C875 211 831 249 777 291" fill="none" stroke="#FFF3F8" stroke-width="1.4" opacity=".44"/>
+    <rect x="13" y="13" width="974" height="254" rx="15" fill="none" stroke="#F8BBD0" opacity=".44"/>
+
+    <g transform="translate(890 145) rotate(16) scale(.77)" fill="#713F60" stroke="#FCE4EE" stroke-width="1.8" stroke-linejoin="round">
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <circle r="9" fill="#F8BBD0"/>
+    </g>
+    <g fill="#FFF3F8">
+      <circle cx="824" cy="192" r="3"/>
+      <circle cx="945" cy="76" r="4"/>
+      <path d="M796 82c0 8-5 13-13 13 8 0 13 5 13 13 0-8 5-13 13-13-8 0-13-5-13-13Z"/>
+    </g>
+
+    <text x="74" y="112" fill="#F8BBD0" font-family="Georgia, serif" font-size="34" font-style="italic">Hey there, I’m</text>
+    <text x="70" y="183" fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">SweetSamanthaVR</text>
+    <path d="M75 215h76" stroke="#F8BBD0" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="163" cy="215" r="2" fill="#F8BBD0"/>
+  </g>
+</svg>

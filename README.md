@@ -1,65 +1,35 @@
 <div align="center">
 
-### 🌸 Hey there, I'm **SweetSamanthaVR** 👋  
+<h1><img src="assets/profile-banner.svg" alt="Hey there, I’m SweetSamanthaVR!" width="1000"/></h1>
 
 </div>
 
----
+I stream whispering ASMR on Twitch. When I’m not streaming, I like building tools in my spare time.
 
-## 🧘‍♀️ About Me
+I’ve started mixing hot chocolate with coffee (so, basically a mocha) and it’s my new favourite drink.
 
-I build VRChat worlds in Unity and Blender, stream ASMR on [Twitch](https://www.twitch.tv/SweetSamanthaASMR) and spend the rest of my time chasing "what if?" ideas, turning them into small tools, experiments, or experiences just to see what happens.
-
-This GitHub is my playground. Expect tinkering.
-
-> 💡 If the app I need doesn't exist, I'll build it.
-
----
-
-## 💻 Code & Creation
-
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-F8BBD0?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/SQLite-F8BBD0?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Unity-F8BBD0?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/Blender-F8BBD0?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/>
-  <img src="https://img.shields.io/badge/C%23-F8BBD0?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAACh0lEQVR4nO3azW9MURjH8UvFe2tRFQmxsGjYsJNuWImUFQ0LkdhQlv4EtKuyECr+AAuxoyyJlZ1QbwkrkbYaC/FSRBT9yE2OYNyZuXPvvOsvmeTO5D7nnO/cc59znuc5UTSv/0Tow3W8C5/4ui9qFWE9LmNOsm5iY9Sswgqcwhfl9RXnsSpqFmEhDuO1yvUGJ7Co0RA78Uh+PcOBRgBsCnO92rqFLfUA6A5z+5va6UdwFmtrAbA4zOX36qdPwXksqwbAgnju4oXGaRLHYqeSFWIb7moe3cP2Sp/C2RILWiM1hzNpQY7n7GwCo+gP3i1eKJdgHXZhBC9z9nE0DcjTjI1PxR2gI0UfHTiYA+hxGpDZDA2PoTPVI/+7r05cydDfbJrGK9WFzB7l9zt5rtJOoyqDjOWBKIC50yiQqWLTCWswjPGwsH3EAwyhp+DeDbhaqZeMqghypIj9fsyUsIuDrH1YjpP4XAlAtUEmkrxTgEjzz37HdOGPUcEYSo2pWiCjRaZTqSdRVlEDQHYn2A3nBSinWoD0Jtg9bEWQlQl2sWfKpahgDKXGVC2Qf9xu3vejUSC9CXbjeQHKqV4v+1ArglxMsOvBh6wwfw5Oke+1AJlMykVhICQPWmZBjDVYxH6gTJLiLfY2yxYl1qsSm8bVOI37wS3PhOs4K9LdbJvGWDfaYRv/S6NVCKzipF9FqlWoG6dPuzJAdIVpVZNQ94lsmg6JtLKZ9fgeHArhQM2SD4PyKY4cL2EPNsf7MiwNBaD+kDPLClAyqEuCGWniBN1IKogmT5nuqAiirZLYbVVWaLtCTx1Lb7exNWrhYujzhhRD26483VYHBtruCEeKQzXXWupQzbyifPoJFXLsQf8u6J4AAAAASUVORK5CYII=&logoColor=white" alt="C#"/>
+<p align="center">
+  <a href="https://www.twitch.tv/SweetSamanthaASMR"><picture><source media="(max-width: 520px)" srcset="assets/badges/twitch-stream.svg" width="132"/><img src="assets/badges/twitch-stream.svg" alt="Twitch Stream"/></picture></a>&ensp;
+  <a href="https://SweetSamanthaVR.com"><picture><source media="(max-width: 520px)" srcset="assets/badges/visit-my-socials.svg" width="132"/><img src="assets/badges/visit-my-socials.svg" alt="Visit my Socials"/></picture></a>
 </p>
 
-## 🕹️ VR Hardware
+**Apps I use:** VS Code, Codex, Unity and Blender
+
+**Code and data:** C#, TypeScript and PostgreSQL
+
+**VR hardware:** Valve Index, Meta Quest Pro, HTC VIVE Trackers and SteamVR base stations
 
 <p>
-  <img src="https://img.shields.io/badge/Valve%20Index-F8BBD0?style=for-the-badge&logo=steam&logoColor=white" alt="Valve Index"/>
-  <img src="https://img.shields.io/badge/Meta%20Quest%20Pro-F8BBD0?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Quest"/>
-  <img src="https://img.shields.io/badge/HTC%20Vive%20Trackers-F8BBD0?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNGRkZGRkYiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE2LjIyNSAxOS4wNDZhMTQuMyAxNC4zIDAgMCAxLTQuMjIyLjY0MiAxNC4zIDE0LjMgMCAwIDEtNC4yMjMtLjY0MmMtMS41Ni0uNTA1LTIuNTI1LTIuMDY2LTIuMjAzLTMuNjcyLjU5Ni0yLjkzOCAyLjExMS01LjUwOCA0LjI2OC03LjQ4MmEzLjE5IDMuMTkgMCAwIDEgNC4zNiAwYzIuMTEyIDEuOTI4IDMuNjI3IDQuNTQ0IDQuMjcgNy40ODIuMjc1IDEuNjA2LS42NDMgMy4yMTMtMi4yNSAzLjY3Mm03LjU3NC0xLjQ3TDE0Ljg5NCAyLjJhMS40OSAxLjQ5IDAgMCAwLTEuMzMtLjc4aC0zLjA3NmExLjQ5IDEuNDkgMCAwIDAtMS4zMzEuNzhMLjIwNyAxNy41NzdjLS4yNzYuNTA1LS4yNzYgMS4xMDEgMCAxLjU2bDEuNTYgMi42NjNjLjI3Ni41MDQuNzguNzggMS4zMzEuNzhoMTcuNzYzYy41NTEgMCAxLjA1Ni0uMjc2IDEuMzMxLS43OGwxLjU2MS0yLjY2M2MuMzIxLS41MDUuMzIxLTEuMTAxLjA0Ni0xLjU2Ii8+PC9zdmc+" alt="HTC Vive"/>
+  <a href="https://github.com/SweetSamanthaVR?tab=repositories">
+    <picture>
+      <source media="(max-width: 520px)" srcset="assets/github-stats-mobile.svg"/>
+      <img src="assets/github-stats.svg" alt="Repository statistics showing public repositories, stars on my repositories, and forks of my repositories."/>
+    </picture>
+  </a>
 </p>
 
-</div>
-
 ---
 
-## 🌐 Socials
-
-<div align="center">
-<p>
-  <a href="https://SweetSamanthaVR.com" target="_blank"><img src="https://img.shields.io/badge/My%20Website-F8BBD0?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"/></a>
-  <a href="https://www.twitch.tv/SweetSamanthaASMR" target="_blank"><img src="https://img.shields.io/badge/Twitch-F8BBD0?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"/></a></p>
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=SweetSamanthaVR&theme=transparent&hide_border=true&ring=F8BBD0&fire=F8BBD0&currStreakLabel=F8BBD0&sideLabels=cccccc&dates=cccccc&currStreakNum=cccccc&sideNums=cccccc)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🎉 Thanks!
-
-Big shoutout to [M1XZG](https://github.com/M1XZG) for showing me the ropes and making GitHub feel way more approachable! 😄
+<p align="center">
+  <small>I’d like to give a special thank you to <a href="https://github.com/M1XZG">M1XZG</a> for helping me get started with GitHub.</small>
+</p>
