@@ -19,7 +19,7 @@ Iâ€™ve started mixing hot chocolate with coffee (so, basically a mocha) and itâ€
 
 **VR hardware:** Valve Index, Meta Quest Pro, HTC VIVE Trackers and SteamVR base stations
 
-<p>
+<p align="center">
   <a href="https://github.com/SweetSamanthaVR?tab=repositories">
     <picture>
       <source media="(max-width: 520px)" srcset="assets/github-stats-mobile.svg"/>
