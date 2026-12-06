@@ -24,7 +24,7 @@
   </g>
   <rect x=".5" y=".5" width="399" height="302" rx="18" fill="none" stroke="#A56C8D"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="200" y="29.5" fill="#FFF3F8" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
+    <text x="200" y="32" fill="#FFF3F8" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
     <path d="M24 102.5h352M24 155.5h352M24 208.5h352M24 261.5h352" fill="none" stroke="#C089A5" opacity=".30"/>
     <g fill="#FFF3F8" font-size="32" font-weight="700" text-anchor="middle">
       <text id="repos" x="62" y="86">9</text>
