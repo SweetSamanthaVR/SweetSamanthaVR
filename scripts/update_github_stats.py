@@ -1,4 +1,4 @@
-"""Refresh the three counts and snapshot date in both profile stats cards."""
+"""Refresh the counts and snapshot date in both profile stats cards."""
 
 from datetime import UTC, datetime
 from html import escape
@@ -6,27 +6,42 @@ from itertools import count
 import json
 from pathlib import Path
 import re
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+
+
+def fetch_github_json(path, **params):
+    request = Request(
+        f"https://api.github.com/{path}?{urlencode(params)}",
+        headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "SweetSamanthaVR-profile-stats",
+        },
+    )
+    with urlopen(request, timeout=20) as response:
+        return json.load(response)
 
 
 def fetch_public_repositories():
     repositories = []
     for page in count(1):
-        request = Request(
-            f"https://api.github.com/users/SweetSamanthaVR/repos"
-            f"?per_page=100&sort=full_name&page={page}",
-            headers={
-                "Accept": "application/vnd.github+json",
-                "User-Agent": "SweetSamanthaVR-profile-stats",
-            },
+        batch = fetch_github_json(
+            "users/SweetSamanthaVR/repos", per_page=100, sort="full_name", page=page
         )
-        with urlopen(request, timeout=20) as response:
-            batch = json.load(response)
         if not isinstance(batch, list):
             raise ValueError("Expected a list of public GitHub repositories.")
         repositories.extend(batch)
         if len(batch) < 100:
             return repositories
+
+
+def fetch_merged_pull_request_count():
+    result = fetch_github_json(
+        "search/issues", q="user:SweetSamanthaVR is:pr is:merged is:public", per_page=1
+    )
+    if result["incomplete_results"]:
+        raise ValueError("GitHub returned an incomplete merged pull request count.")
+    return result["total_count"]
 
 
 def replace_svg_text(svg, element_id, value):
@@ -40,11 +55,16 @@ def replace_svg_text(svg, element_id, value):
     return updated
 
 
-def refresh_cards(cards, repositories, snapshot_date):
+def refresh_cards(cards, repositories, merged_pull_requests, snapshot_date):
     repos = len(repositories)
     stars = sum(repo["stargazers_count"] for repo in repositories)
     forks = sum(repo["forks_count"] for repo in repositories)
-    counts = (("repos", repos), ("stars", stars), ("forks", forks))
+    counts = (
+        ("repos", repos),
+        ("stars", stars),
+        ("forks", forks),
+        ("merged-prs", merged_pull_requests),
+    )
 
     original_cards = {card: card.read_bytes().decode("utf-8") for card in cards}
     updated_cards = {}
@@ -57,8 +77,9 @@ def refresh_cards(cards, repositories, snapshot_date):
 
     formatted_date = f"{snapshot_date.day} {snapshot_date:%B %Y}"
     summary = (
-        f"{repos} public repositories, {stars} stars on my repositories, and "
-        f"{forks} forks of my repositories. Last updated {formatted_date}."
+        f"{repos} public repositories, {stars} stars on my repositories, "
+        f"{forks} forks of my repositories, and {merged_pull_requests} PRs merged "
+        f"into my repos. Last updated {formatted_date}."
     )
     for card, svg in updated_cards.items():
         svg = replace_svg_text(svg, "snapshot", f"Last updated: {formatted_date}")
@@ -71,5 +92,10 @@ def refresh_cards(cards, repositories, snapshot_date):
 if __name__ == "__main__":
     assets = Path(__file__).resolve().parents[1] / "assets"
     cards = (assets / "github-stats.svg", assets / "github-stats-mobile.svg")
-    changed = refresh_cards(cards, fetch_public_repositories(), datetime.now(UTC).date())
+    changed = refresh_cards(
+        cards,
+        fetch_public_repositories(),
+        fetch_merged_pull_request_count(),
+        datetime.now(UTC).date(),
+    )
     print("Updated GitHub stats cards." if changed else "GitHub stats are unchanged.")

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-labelledby="title summary">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="303" viewBox="0 0 400 303" role="img" aria-labelledby="title summary">
   <title id="title">Repository statistics</title>
-  <desc id="summary">9 public repositories, 19 stars on my repositories, and 2 forks of my repositories. Last updated 5 December 2026.</desc>
+  <desc id="summary">9 public repositories, 19 stars on my repositories, 3 forks of my repositories, and 10 PRs merged into my repos. Last updated 6 December 2026.</desc>
   <defs>
     <linearGradient id="plum" x2="100%" y2="100%">
       <stop stop-color="#352037"/>
@@ -12,30 +12,32 @@
       <stop offset="1" stop-color="#5B314D"/>
     </linearGradient>
     <clipPath id="card-bounds">
-      <rect x=".5" y=".5" width="399" height="249" rx="18"/>
+      <rect x=".5" y=".5" width="399" height="302" rx="18"/>
     </clipPath>
   </defs>
-  <rect x=".5" y=".5" width="399" height="249" rx="18" fill="url(#plum)"/>
+  <rect x=".5" y=".5" width="399" height="302" rx="18" fill="url(#plum)"/>
   <g clip-path="url(#card-bounds)">
     <rect width="400" height="48" fill="url(#header-rose)"/>
     <path d="M352 0h48v48h-101C325 37 346 20 352 0Z" fill="#E5A3C2" opacity=".28"/>
     <path d="M377 0c-9 21-27 38-47 48" fill="none" stroke="#FCE4EE" opacity=".24"/>
     <path d="M0 48h400" stroke="#C089A5" opacity=".38"/>
   </g>
-  <rect x=".5" y=".5" width="399" height="249" rx="18" fill="none" stroke="#A56C8D"/>
+  <rect x=".5" y=".5" width="399" height="302" rx="18" fill="none" stroke="#A56C8D"/>
   <g font-family="Segoe UI, Arial, sans-serif">
     <text x="200" y="32" fill="#FFF3F8" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
-    <path d="M24 102.5h352M24 155.5h352M24 208.5h352" fill="none" stroke="#C089A5" opacity=".30"/>
+    <path d="M24 102.5h352M24 155.5h352M24 208.5h352M24 261.5h352" fill="none" stroke="#C089A5" opacity=".30"/>
     <g fill="#FFF3F8" font-size="32" font-weight="700" text-anchor="middle">
       <text id="repos" x="62" y="86">9</text>
       <text id="stars" x="62" y="139">19</text>
-      <text id="forks" x="62" y="192">2</text>
+      <text id="forks" x="62" y="192">3</text>
+      <text id="merged-prs" x="62" y="245">10</text>
     </g>
     <g fill="#F8BBD0" font-size="19">
       <text x="110" y="82">Public repositories</text>
       <text x="110" y="135">Stars on my repositories</text>
       <text x="110" y="188">Forks of my repositories</text>
+      <text x="110" y="241">PRs merged into my repos</text>
     </g>
-    <text id="snapshot" x="200" y="234" fill="#D5ACC2" font-size="15" text-anchor="middle">Last updated: 5 December 2026</text>
+    <text id="snapshot" x="200" y="287" fill="#D5ACC2" font-size="15" text-anchor="middle">Last updated: 6 December 2026</text>
   </g>
 </svg>
