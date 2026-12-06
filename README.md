@@ -22,7 +22,7 @@ Iâ€™ve started mixing hot chocolate with coffee (so, basically a mocha) and itâ€
 <p align="center">
   <a href="https://github.com/SweetSamanthaVR?tab=repositories">
     <picture>
-      <source media="(max-width: 520px)" srcset="assets/github-stats-mobile.svg"/>
+      <source media="(max-width: 640px)" srcset="assets/github-stats-mobile.svg"/>
       <img src="assets/github-stats.svg" alt="Public repository count, stars, forks, and merged pull requests."/>
     </picture>
   </a>
