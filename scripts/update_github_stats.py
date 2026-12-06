@@ -77,9 +77,8 @@ def refresh_cards(cards, repositories, merged_pull_requests, snapshot_date):
 
     formatted_date = f"{snapshot_date.day} {snapshot_date:%B %Y}"
     summary = (
-        f"{repos} public repositories, {stars} stars on my repositories, "
-        f"{forks} forks of my repositories, and {merged_pull_requests} PRs merged "
-        f"into my repos. Last updated {formatted_date}."
+        f"My {repos} public repositories have {stars} stars, {forks} forks, "
+        f"and {merged_pull_requests} merged pull requests. Last updated {formatted_date}."
     )
     for card, svg in updated_cards.items():
         svg = replace_svg_text(svg, "snapshot", f"Last updated: {formatted_date}")
