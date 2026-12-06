@@ -23,7 +23,7 @@
     <path d="M0 48h640" stroke="#C089A5" opacity=".38"/>
   </g>
   <rect x=".5" y=".5" width="639" height="207" rx="18" fill="none" stroke="#A56C8D"/>
-  <text x="320" y="35" fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
+  <text x="320" y="29.5" fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle">Repository statistics</text>
   <path d="M160 64v87M320 64v87M480 64v87" fill="none" stroke="#C089A5" opacity=".30"/>
   <g fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" text-anchor="middle">
     <text id="repos" x="80" y="105">9</text>
@@ -42,5 +42,5 @@
     <text x="560" y="150">pull requests</text>
   </g>
   <path d="M52 164.5h536" fill="none" stroke="#C089A5" opacity=".30"/>
-  <text id="snapshot" x="320" y="186.5" fill="#D5ACC2" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Last updated: 6 December 2026</text>
+  <text id="snapshot" x="320" y="189" fill="#D5ACC2" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Last updated: 6 December 2026</text>
 </svg>
