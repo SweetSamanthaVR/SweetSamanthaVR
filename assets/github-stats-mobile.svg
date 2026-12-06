@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="303" viewBox="0 0 400 303" role="img" aria-labelledby="title summary">
   <title id="title">Repository statistics</title>
-  <desc id="summary">My 9 public repositories have 19 stars, 3 forks, and 13 merged pull requests. Last updated 6 December 2026.</desc>
+  <desc id="summary">My 9 public repositories have 19 stars, 3 forks, and 14 merged pull requests. Last updated 6 December 2026.</desc>
   <defs>
     <linearGradient id="plum" x2="100%" y2="100%">
       <stop stop-color="#352037"/>
@@ -30,7 +30,7 @@
       <text id="repos" x="62" y="86">9</text>
       <text id="stars" x="62" y="139">19</text>
       <text id="forks" x="62" y="192">3</text>
-      <text id="merged-prs" x="62" y="245">13</text>
+      <text id="merged-prs" x="62" y="245">14</text>
     </g>
     <g fill="#F8BBD0" font-size="19">
       <text x="110" y="82">Public repositories</text>
