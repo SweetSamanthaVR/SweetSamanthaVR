@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="208" viewBox="0 0 640 208" role="img" aria-labelledby="title summary">
   <title id="title">Repository statistics</title>
-  <desc id="summary">My 9 public repositories have 19 stars, 3 forks, and 16 merged pull requests. Last updated 6 December 2026.</desc>
+  <desc id="summary">My 9 public repositories have 20 stars, 3 forks, and 16 merged pull requests. Last updated 7 December 2026.</desc>
   <defs>
     <linearGradient id="plum" x2="100%" y2="100%">
       <stop stop-color="#352037"/>
@@ -27,7 +27,7 @@
   <path d="M160 63v87M320 63v87M480 63v87" fill="none" stroke="#C089A5" opacity=".30"/>
   <g fill="#FFF3F8" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" text-anchor="middle">
     <text id="repos" x="80" y="98">9</text>
-    <text id="stars" x="240" y="98">19</text>
+    <text id="stars" x="240" y="98">20</text>
     <text id="forks" x="400" y="98">3</text>
     <text id="merged-prs" x="560" y="98">16</text>
   </g>
@@ -42,5 +42,5 @@
     <text x="560" y="143">pull requests</text>
   </g>
   <path d="M52 164.5h536" fill="none" stroke="#C089A5" opacity=".30"/>
-  <text id="snapshot" x="320" y="189" fill="#D5ACC2" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Last updated: 6 December 2026</text>
+  <text id="snapshot" x="320" y="189" fill="#D5ACC2" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Last updated: 7 December 2026</text>
 </svg>
