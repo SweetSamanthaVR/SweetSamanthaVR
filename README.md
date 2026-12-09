@@ -15,7 +15,7 @@ Iâ€™ve started mixing hot chocolate with coffee (so, basically a mocha) and itâ€
 
 **Apps I use:** VS Code, Codex, Unity and Blender
 
-**Code and data:** C#, TypeScript and PostgreSQL
+**Code and data:** C#, C++, TypeScript, JavaScript, Python, PowerShell and SQL (PostgreSQL)
 
 **VR hardware:** Valve Index, Meta Quest Pro, HTC VIVE Trackers and SteamVR base stations
 
