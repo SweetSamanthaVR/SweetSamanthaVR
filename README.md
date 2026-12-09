@@ -13,9 +13,9 @@ Iâ€™ve started mixing hot chocolate with coffee (so, basically a mocha) and itâ€
   <a href="https://SweetSamanthaVR.com"><picture><source media="(max-width: 520px)" srcset="assets/badges/visit-my-socials.svg" width="132"/><img src="assets/badges/visit-my-socials.svg" alt="Visit my Socials"/></picture></a>
 </p>
 
-**Apps I use:** VS Code, Codex, Unity and Blender
+**Tools I use to build with:** VS Code, Codex, Unity and Blender
 
-**Code and data:** C#, C++, TypeScript, JavaScript, Python, PowerShell and SQL (PostgreSQL)
+**Programming languages and databases:** C#, C++, TypeScript, JavaScript, Python, PowerShell and SQL (PostgreSQL)
 
 **VR hardware:** Valve Index, Meta Quest Pro, HTC VIVE Trackers and SteamVR base stations
 
