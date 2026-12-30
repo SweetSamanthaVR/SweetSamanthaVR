@@ -20,6 +20,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Refresh cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_github_stats.py
       - name: Save updated cards
         run: |

@@ -4,8 +4,11 @@ from datetime import UTC, datetime
 from html import escape
 from itertools import count
 import json
+import os
 from pathlib import Path
 import re
+import time
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -18,8 +21,31 @@ def fetch_github_json(path, **params):
             "User-Agent": "SweetSamanthaVR-profile-stats",
         },
     )
-    with urlopen(request, timeout=20) as response:
-        return json.load(response)
+    if token := os.getenv("GITHUB_TOKEN"):
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
+
+    for attempt in range(2):
+        try:
+            with urlopen(request, timeout=20) as response:
+                return json.load(response)
+        except HTTPError as error:
+            if attempt or error.code not in (403, 429):
+                raise
+            retry_after = error.headers.get("Retry-After")
+            reset = error.headers.get("X-RateLimit-Reset", "")
+            if retry_after and retry_after.isdigit():
+                delay = int(retry_after) + 1
+            elif error.headers.get("X-RateLimit-Remaining") == "0" and reset.isdigit():
+                delay = max(1, int(reset) - int(time.time()) + 1)
+            elif error.code == 429:
+                delay = 60
+            else:
+                raise
+            # Leave time for the remaining requests and push in the five-minute job.
+            if delay > 90:
+                raise
+            print(f"GitHub rate limit reached. Retrying in {delay}s.", flush=True)
+            time.sleep(delay)
 
 
 def fetch_public_repositories():
